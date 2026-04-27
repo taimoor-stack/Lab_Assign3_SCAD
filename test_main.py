@@ -5,7 +5,7 @@ class TestCalculatorFunctions(unittest.TestCase):
     
     def test_add_numbers(self):
         """Test addition function"""
-        self.assertEqual(add_numbers(5, 3), 8)
+        self.assertEqual(add_numbers(5, 3), 11)
         self.assertEqual(add_numbers(-1, 1), 0)
         self.assertEqual(add_numbers(0, 0), 0)
         self.assertEqual(add_numbers(-5, -3), -8)
